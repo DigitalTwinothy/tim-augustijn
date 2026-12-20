@@ -1,20 +1,20 @@
 {
- "opgehaald": "2026-12-20T13:29+00:00",
+ "opgehaald": "2026-12-20T18:32+00:00",
  "water": {
   "plek": "Maas bij Lith",
-  "nap_m": 4.86,
-  "tijd": "2026-12-20T14:00:00+01:00"
+  "nap_m": 4.9,
+  "tijd": "2026-12-20T19:20:00+01:00"
  },
  "weer": {
   "plek": "Volkel",
-  "temp": 10.8,
+  "temp": 6.7,
   "tekst": "Zwaar bewolkt",
-  "tijd": "2026-12-20T14:10:00"
+  "tijd": "2026-12-20T19:20:00"
  },
  "lucht": {
   "plek": "Nistelrode-Gagelstraat",
   "km": 16,
-  "no2": 3.67,
-  "tijd": "2026-12-20T13:00:00+00:00"
+  "no2": 15.21,
+  "tijd": "2026-12-20T18:00:00+00:00"
  }
 }
